@@ -1,0 +1,27 @@
+// Use this file as .vscode/launch.json to run/debug Java in VS Code.
+// Requires "Debugger for Java" (vscjava.vscode-java-debug) extension.
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch Main",
+            "request": "launch",
+            // Replace with your main class full name, e.g. "com.example.Main" or "Main" if default package
+            "mainClass": "NotePad",
+            // Optional: set projectName if you use VS Code Java projects; otherwise leave empty
+            "projectName": "",
+            // Use the integrated terminal for program I/O
+            "console": "integratedTerminal",
+            // Program arguments, e.g. "--input file.txt"
+            "args": ""
+        },
+        {
+            "type": "java",
+            "name": "Attach to Remote (5005)",
+            "request": "attach",
+            "hostName": "localhost",
+            "port": 5005
+        }
+    ]
+}
